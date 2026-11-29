@@ -1,7 +1,1 @@
-{
-  "name": "Fake Mute/Deafen",
-  "description": "Los demás te ven muteado y ensordecido, aunque puedas hablar y oír.",
-  "authors": [{ "name": "tu-usuario" }],
-  "main": "index.js",
-  "vendetta": { "icon": "ic_mic_neutral_24px" }
-}
+{"name":"Fake Mute/Deafen","description":"Los demas te ven muteado y ensordecido, aunque puedas hablar y oir.","authors":[{"name":"YeruzaDC"}],"main":"index.js","vendetta":{"icon":"ic_mic_neutral_24px"},"hash":"4a27aa59904b9c3bfdc9cc4d05427dfd12183d7a2bb118ee91fd8fcec499b108"}
