@@ -1,0 +1,7 @@
+{
+  "name": "Fake Mute/Deafen",
+  "description": "Los demás te ven muteado y ensordecido, aunque puedas hablar y oír.",
+  "authors": [{ "name": "tu-usuario" }],
+  "main": "index.js",
+  "vendetta": { "icon": "ic_mic_neutral_24px" }
+}
